@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Agenda de Voos — somente Web
 
 Código-fonte do frontend Web em React 19, TypeScript, TanStack Start/Router, Vite e Tailwind CSS 4.
@@ -80,3 +81,7 @@ TanStack Start usa um servidor: não abra os arquivos com duplo clique como HTML
 O pacote mantém a configuração pública `@lovable.dev/vite-tanstack-config` e o adaptador
 original. O código herdado possui pendências de formatação; não execute formatação global
 sem revisar as alterações. Consulte `VERIFICACAO.md` para os testes desta entrega.
+=======
+# agenda-voos-web
+Web Application voltada para agenda de voos particulares
+>>>>>>> e50d68fa6079791e2214874cd0dde01d1e6fb177
